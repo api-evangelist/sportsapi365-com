@@ -1,0 +1,31 @@
+aid: sportsapi365-com
+name: Sports Api365
+description: 'Sports Api365 is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/sportsapi365-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-16'
+modified: '2026-12-16'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://sportsapi365.com/
+- type: Documentation
+  url: https://sportsapi365.com/docs/direct/tennis
+x-submission-notes: Access real-time sports data with a powerful Sports API designed for developers, businesses,
+  and sports platforms. Get live scores, fixtures, standings, player statistics, team information, and
+  match results across multiple sports. Enjoy fast, reliable, and easy-to-integrate API solutions for
+  websit
+x-submission-probe: 200 https://sportsapi365.com/ | z=404 | docs:200 api:404 openapi.json:404 llms.txt:404  |
+  park= | Sports Data API&#x27;s For Tennis, Football, Basketball, Cricket | apis.io=404 gh=no
