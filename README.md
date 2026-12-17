@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sports Api365 is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://sportsapi365.com/
+Sports Api365 provides real-time sports data APIs covering tennis, football, basketball, cricket and more. Developers can access live scores, fixtures, standings, player statistics, team information, odds and predictions, as well as historical data. The service is designed for easy integration into websites, mobile apps, and platforms, offering fast, reliable and comprehensive sports information across multiple disciplines.
+
+**Areas:** Company · Sports · Data · API · Real-time
+
+## Sports Api365 on APIs.io
+
+Everything profiled for Sports Api365 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sportsapi365-com/](https://apis.io/providers/sportsapi365-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Sports Api365 direct API](https://apis.io/apis/sportsapi365-com/direct-api/) — Sports Api365 direct API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-16); not the provider's own document.
+- [Sports Api365 rapid API](https://apis.io/apis/sportsapi365-com/rapid-api/) — Sports Api365 rapid API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-16); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [GetV1TennisRankingResponse](https://apis.io/schemas/sportsapi365-com/sportsapi365-com-get-v1-tennis-ranking-response/)
+- [GetV1TennisRoundResponse](https://apis.io/schemas/sportsapi365-com/sportsapi365-com-get-v1-tennis-round-response/)
+- [GetV1TennisSearchResponse](https://apis.io/schemas/sportsapi365-com/sportsapi365-com-get-v1-tennis-search-response/)
+- [GetV1TennisTourtypeFixturesDateonlyResponse](https://apis.io/schemas/sportsapi365-com/sportsapi365-com-get-v1-tennis-tourtype-fixtures-dateonly-response/)
+- [GetWsTokenResponse](https://apis.io/schemas/sportsapi365-com/sportsapi365-com-get-ws-token-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sportsapi365 Com Context](https://apis.io/jsonld/sportsapi365-com/sportsapi365-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sports Api365 API Rules](https://apis.io/rules/sportsapi365-com/sportsapi365-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sports Api365 Authentication](https://apis.io/security/sportsapi365-com/sportsapi365-com-authentication/)
+- [Sports Api365 Domain Security](https://apis.io/security/sportsapi365-com/sportsapi365-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sportsapi365.com/)
+- [Documentation](https://sportsapi365.com/docs/direct/tennis)
+- [Getting started](https://sportsapi365.com/docs/direct/tennis/guides/getting-started)
+- [Pricing](https://sportsapi365.com/pricing)
+- [Support](https://sportsapi365.com/dashboard/support)
+- [Changelog](https://sportsapi365.com/changelog)
+- [Privacy policy](https://sportsapi365.com/privacy)
+- [GitHub](https://github.com/sportsapi365)
+
+## API Evangelist rating
+
+**Kin Score 45.8** — developing · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 57.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 27.7 |
+
+**Agent readiness 20.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sportsapi365-com/](https://apis.io/providers/sportsapi365-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sports Api365: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sportsapi365-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
